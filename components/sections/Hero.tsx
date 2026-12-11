@@ -1,4 +1,5 @@
 import PortraitScene from "@/components/three/scenes/PortraitScene"
+import PortraitSceneLoader from "../three/scenes/PortraitSceneLoader";
 
 const Hero = () => {
     return (
@@ -21,7 +22,7 @@ const Hero = () => {
                 </div>
 
                 <div className="hero-section-3d-area" aria-hidden="true">
-                    
+                    <PortraitSceneLoader />
                 </div>
             </div>
         </section>

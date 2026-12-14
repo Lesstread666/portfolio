@@ -1,4 +1,3 @@
-import PortraitScene from "@/components/three/scenes/PortraitScene"
 import PortraitSceneLoader from "../three/scenes/PortraitSceneLoader";
 
 const Hero = () => {

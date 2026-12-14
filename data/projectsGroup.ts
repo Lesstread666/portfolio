@@ -12,6 +12,16 @@ export const projects: Project[] = [
         githubUrl: "https://github.com/Lesstread666/Cinex",
     },
     {
+        id: "ticklist",
+        title: "Ticklist",
+        description:
+            "AI-built goal planner made by prompting in Lovable: describe a big goal and it is split into small tasks with priorities, roles and deadlines, with delayed tasks clearly flagged.",
+        technologies: ["Lovable", "AI Prompting", "TypeScript", "Vite", "Supabase"],
+        imageSrc: "/projects/ticklist.webp",
+        liveUrl: "https://goal-to-done-compass.lovable.app/",
+        githubUrl: "https://github.com/Lesstread666/goal-to-done-compass",
+    },
+    {
         id: "recipe-restaurant",
         title: "Recipe Restaurant",
         description:

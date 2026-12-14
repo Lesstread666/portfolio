@@ -110,7 +110,7 @@
 
     /* Hero section: reserved space for 3D avatar */
     .hero-section-3d-area {
-        @apply h-80 rounded-full border border-surface-border bg-surface md:h-130;
+        @apply mx-auto aspect-square w-full max-w-80 overflow-hidden rounded-full border border-surface-border bg-surface md:max-w-130;
         box-shadow:
             0 0 30px color-mix(in srgb, var(--color-neon-purple-deep) 25%, transparent),
             inset 0 0 40px color-mix(in srgb, var(--color-neon-purple-deep) 15%, transparent);
